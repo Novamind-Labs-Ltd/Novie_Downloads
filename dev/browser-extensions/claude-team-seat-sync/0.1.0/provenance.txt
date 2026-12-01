@@ -1,0 +1,11 @@
+Novie Claude Team Seats 0.1.0
+Linear issue: NOV-6919
+Source repository: Novamind-Labs-Ltd/Novie_CP_web
+Source commit: 14b7abab2b9fde2f10e6549b6ac2a1da1cca2432
+Build runtime: Bun 1.4.0
+Build command: bun run extension:build
+Artifact SHA256: c12824c07f0a40ea4ecf60394f3c55b652d02a311cf9d4171ec7b47b3b286f50
+Artifact bytes: 15688
+Validation: final Web CI passed; anonymous real-MV3 integration passed.
+Distribution: DEV archive only; unpacked extension, not a store release.
+No desktop appcast was changed because this is not a Sparkle package.
