@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed UAT updates for Novie Control on macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.18</title>
+      <pubDate>Wed, 02 Dec 2026 22:14:41 GMT</pubDate>
+      <description>Displays workload diagnostics consistently as Stage : CODE, including Complete : OK. Built from source 5bc2043.</description>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.18</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v1.0.18/Novie-1.0.18-arm64.dmg" length="47180223" type="application/octet-stream" sparkle:edSignature="1uVSfL0OtnXy+8h1YU7Cu04qkH53BRwXDrote2pFp+4SH7E7APj8UJH/JliAZElQJU8gPPQq8cPZOIvNaDwHBA=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 1.0.17</title>
       <pubDate>Thu, 19 Nov 2026 20:15:09 GMT</pubDate>
       <description>Includes Memory Hooks, isolated DEV and UAT update state, and cleanup of updater files after uninstall.</description>
@@ -206,6 +217,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iiInIEat9PblLDXsiCoqfYkMqWMUD0pdQGDSvMQX7R52+gisAMGAH5dwYGq8c2FcctHCt4xPjTg+uqf/AbRGBQ==
-length: 16248
+edSignature: B3xAoAmq3ig4Ug3kKHMTSnKLRkJO6bdhM5OlZaAQfm9vF40c3SpZQIoBQsPEr1po8CeYwt0xscPwyw/pEJ9xBQ==
+length: 17132
 -->
