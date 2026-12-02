@@ -50,9 +50,11 @@ Novie Desktop APP DEV 1.0.30 适用于 macOS 14 或更高版本的 Apple Silicon
 
 ## 当前 UAT 版本
 
-Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon Mac。此包从 `codex/nov-6927-workload-diagnostic-format` 的 `5bc2043` 构建，基于 `feat/daemon-memory-hooks-zcb`，包含 Memory Hooks 和会话 Workload 绑定，并将工作负载诊断统一显示为 `Stage : CODE`，例如 `Complete : OK` 和 `Transport : REQUEST_FAILED`。原始诊断导出及缺少后台诊断时的 uiCode 兜底保持不变。
+Novie Desktop APP UAT 1.0.19 适用于 macOS 14 或更高版本的 Apple Silicon Mac。此包从已 rebase 到 main `0055f91` 的 `feat/daemon-memory-hooks-zcb` 提交 `79b8709` 构建，采用主线原生设计系统、品牌字体和颜色，并保留 Memory Hooks、会话 Workload 绑定和 `Stage : CODE` 诊断显示，例如 `Complete : OK`。
 
-安装包已完成 Developer ID 签名、公证和 stapling。安装包、校验和和来源记录见 [UAT 1.0.18 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.18)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
+安装包已完成 Developer ID 签名、公证和 stapling。已用 1.0.18 的真实更新校验代码验证候选签名清单、版本选择、公开地址的真实下载、长度与签名，以及应用和 Service 的结构、版本和 UAT 信任配置，验证到可准备安装阶段；未执行实际应用替换。更新公钥、固定 UAT 清单地址和后台组件路径保持兼容。
+
+安装包、校验和和来源记录见 [UAT 1.0.19 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.19)。现有 1.0.18 UAT 客户端继续通过原固定更新入口获取此版本。
 
 ## 发布顺序
 

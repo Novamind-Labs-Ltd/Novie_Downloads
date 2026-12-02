@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed UAT updates for Novie Control on macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.19</title>
+      <pubDate>Wed, 02 Dec 2026 23:22:56 GMT</pubDate>
+      <description>Includes the main native design system with Memory workload selection, session binding and Stage : CODE diagnostics. Built from the rebased Memory branch, source 79b8709.</description>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.19</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v1.0.19/Novie-1.0.19-arm64.dmg" length="47231521" type="application/octet-stream" sparkle:edSignature="yI/vFcjX0MS8hZNwIp1WfeiLUCyryWUIiPA94JRrS6IRmH5tmilzKdiV09IwG3KhC9unCeW9nZ4wElbT9ciXDg=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 1.0.18</title>
       <pubDate>Wed, 02 Dec 2026 22:14:41 GMT</pubDate>
       <description>Displays workload diagnostics consistently as Stage : CODE, including Complete : OK. Built from source 5bc2043.</description>
@@ -205,18 +216,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v0.0.128/Novie-0.0.128-arm64.dmg" length="27652489" type="application/octet-stream" sparkle:edSignature="WQoOYAmbiJujv7IIiNGCmwlNHWmuIvWPkCsBJ9w90laPLpWe68rKT2MyrlFQ9YVh33MbYH/8nJ8rh9l8mRZzCA=="></enclosure>
     </item>
-    <item>
-      <title>Novie Control UAT 0.0.127</title>
-      <pubDate>Tue, 10 Nov 2026 07:41:47 GMT</pubDate>
-      <sparkle:channel>uat</sparkle:channel>
-      <sparkle:version>0.0.127</sparkle:version>
-      <sparkle:shortVersionString>0.0.127</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v0.0.127/Novie-0.0.127-arm64.dmg" length="27652539" type="application/octet-stream" sparkle:edSignature="IQ+WZDaVk3OyDoZUmnAhxVCWd0OSilc4hMct3j/WQTbF/Ie05s+KktIUnI0F7yxMNcF7yZpY2pr0Qd/cecQeCQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: B3xAoAmq3ig4Ug3kKHMTSnKLRkJO6bdhM5OlZaAQfm9vF40c3SpZQIoBQsPEr1po8CeYwt0xscPwyw/pEJ9xBQ==
-length: 17132
+edSignature: RJL1bAt95cS8+01DELoZwBOgwIsXl1AKvzb5z6dMktZyuH0vU2Tw/FrC57RQM8pIaxAoRhLx6tnscEJ+5H8CDg==
+length: 17335
 -->
