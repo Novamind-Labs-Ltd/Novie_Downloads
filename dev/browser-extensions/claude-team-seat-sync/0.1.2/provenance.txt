@@ -1,0 +1,18 @@
+Novie Claude Team Seats 0.1.2
+Linear issue: NOV-6944
+Source repository: Novamind-Labs-Ltd/Novie_CP_web
+Source branch: fix/nov-6944-claude-semantic-controls
+Source commit: 9bc671b8af7d317c14e596907b29fa6dd320a821
+Base main: ee7c7af6
+Build runtime: official Node 24.19.0 / Bun 1.4.4
+Build command: bun run ci (includes bun run extension:build; production-domain connector)
+Artifact SHA256: 7209291ae06cb3e4e06cb2c4f7b02cc24b2d07ffa8b7e9b29159d895de6cc9c1
+Artifact bytes: 16387
+Fix: recognise the observed span role="button" Manage control while retaining native-button support; reject disabled controls before clicking.
+Regression: the actual semantic Manage structure failed with PAGE_UNSUPPORTED before the runtime fix.
+Validation: 760 test files / 5431 tests and production build passed; 14 focused DOM tests passed; real-MV3 anonymous integration passed complete 23-member pagination, native Manage compatibility, disabled semantic Manage rejection, login required and incomplete-page rejection with no mutation.
+Graph review: LOW for the 12 changed files; callback registrations were source-confirmed where graph traversal was unresolved.
+Permissions: manifest differs from 0.1.1 only in version; no new site access, credential collection or financial behavior.
+Distribution: DEV unpacked-extension archive; not a Chrome Web Store release.
+Desktop appcasts: unchanged; DEV 18 items / UAT 19 items / PROD 4 items, all within the 20-item limit.
+Installed extension: replace the files in the existing unpacked directory, click Reload in Chrome's Extensions page, then refresh Novie and retry. No live account snapshot was saved.
