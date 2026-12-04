@@ -54,6 +54,12 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 
 安装包已完成 Developer ID 签名、公证和 stapling。安装包、校验和和来源记录见 [UAT 1.0.18 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.18)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
 
+## Claude Team 席位浏览器扩展（DEV）
+
+[Novie Claude Team Seats 0.1.3](dev/browser-extensions/claude-team-seat-sync/0.1.3/novie-claude-seat-sync.zip) 修复 Claude 管理页面尚未就绪时的读取失败，并识别以 `aria-disabled` 标记的成员列表末页。来源为 `Novie_CP_web` 的 `fix/nov-6947-claude-team-sync` 分支、提交 `f25d2de0ccb9e361460007e3ead97b46eb12b553`（NOV-6947）；源码修复见 [Novie_CP_web #504](https://github.com/Novamind-Labs-Ltd/Novie_CP_web/pull/504)。
+
+包的 [SHA256](dev/browser-extensions/claude-team-seat-sync/0.1.3/novie-claude-seat-sync.zip.sha256) 和 [来源及验证记录](dev/browser-extensions/claude-team-seat-sync/0.1.3/provenance.txt) 随版本保留。解压后替换现有扩展目录内的文件，在 Chrome 的扩展页面点击 Reload，再刷新 Novie；这是 DEV 的解压扩展归档。真实浏览器已成功预览 23 个购买席位和 23 位成员；此次验证未创建订阅或修改 Claude 配置。Desktop APP 的更新清单不变。
+
 ## 发布顺序
 
 1. 构建并验证对应环境的安装包，完成代码签名、公证和更新签名。
