@@ -1,13 +1,14 @@
 # Novie_Downloads
 
-Novie 的公开下载仓库，用于分发安装包和 macOS Sparkle 更新清单。源码开发仓库保持私有。
+Novie 的公开下载仓库，用于分发安装包，以及 macOS 和 Windows 各自的签名更新清单。源码开发仓库保持私有。
 
 ## 环境目录
 
 ```text
-dev/appcast.xml    DEV 更新清单
-uat/appcast.xml    UAT 更新清单
-prod/appcast.xml   PROD 更新清单
+dev/appcast.xml            DEV macOS 更新清单
+uat/appcast.xml            UAT macOS 更新清单
+uat/windows-appcast.xml    UAT Windows 更新清单
+prod/appcast.xml           PROD macOS 更新清单
 ```
 
 各环境使用独立的签名更新清单，发布状态以对应的 `appcast.xml` 和版本 Release 为准。
@@ -23,6 +24,16 @@ Git 中的文件与 GitHub Release 附件是两份独立的内容。提交或推
 | DEV | [dev/appcast.xml](dev/appcast.xml) | `dev-updates` | [DEV 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-updates/appcast.xml) |
 | UAT | [uat/appcast.xml](uat/appcast.xml) | `uat-updates` | [UAT 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-updates/appcast.xml) |
 | PROD | [prod/appcast.xml](prod/appcast.xml) | `prod-updates` | [PROD 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/prod-updates/appcast.xml) |
+
+### Windows 更新清单
+
+Windows 使用独立的签名清单，不与 macOS 共用（见 Novie_CP_daemon ADR 0147）。Windows 清单作为 `windows-appcast.xml` 上传到同一个通道 Release；安装包放在独立的 `<环境>-windows-v<版本>` Release，例如 `uat-windows-v0.1.3`，不与 macOS 和 Apple Business 的 `<环境>-v<版本>` 混用。
+
+| 环境 | 仓库中的源文件 | 托管清单的 Release Tag | 客户端固定地址 |
+| --- | --- | --- | --- |
+| UAT | [uat/windows-appcast.xml](uat/windows-appcast.xml) | `uat-updates` | [UAT Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-updates/windows-appcast.xml) |
+
+DEV 和 PROD 的 Windows 清单在首次发布时按同样规则创建。Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast` job 在持有该环境签名私钥的 GitHub 环境中生成和签名；不要手工编辑已签名的清单。每个清单最多保留 20 个条目。
 
 这些入口分别更新，不使用全仓库的 `latest` 为客户端选择环境。
 
@@ -54,6 +65,10 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 
 安装包已完成 Developer ID 签名、公证和 stapling。安装包、校验和和来源记录见 [UAT 1.0.18 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.18)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
 
+## 当前 Windows UAT 版本
+
+Novie Desktop APP UAT 0.1.3 适用于 Windows 11 x64。这是第一个支持应用内更新的 Windows UAT 包，从 Novie_CP_daemon main 的 `7477789` 构建，由公开签名 workflow 完成 Authenticode 签名（运行 47967298819），并从固定的 UAT Windows 入口读取独立签名的清单。安装包和校验和见 [UAT Windows 0.1.3 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.3)。更早的 Windows UAT 包没有更新公钥，无法应用内更新，请手动安装一次此版本。
+
 ## Claude Team 席位浏览器扩展（DEV）
 
 [Novie Claude Team Seats 0.1.3](dev/browser-extensions/claude-team-seat-sync/0.1.3/novie-claude-seat-sync.zip) 修复 Claude 管理页面尚未就绪时的读取失败，并识别以 `aria-disabled` 标记的成员列表末页。来源为 `Novie_CP_web` 的 `fix/nov-6947-claude-team-sync` 分支、提交 `f25d2de0ccb9e361460007e3ead97b46eb12b553`（NOV-6947）；源码修复见 [Novie_CP_web #504](https://github.com/Novamind-Labs-Ltd/Novie_CP_web/pull/504)。
@@ -66,7 +81,7 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 2. 上传安装包到本仓库独立的版本 Release，例如 `dev-v1.2.0`；确认公开下载地址可用。
 3. 为该环境生成包含真实下载地址、版本、大小和签名的完整清单，更新对应目录中的文件并提交。
 4. 完成该环境的发布批准；PROD 保留人工批准。
-5. 在对应的通道 Release（例如 `dev-updates`）上传文件名为 `appcast.xml` 的已签名清单，最后检查固定入口。
+5. 在对应的通道 Release（例如 `dev-updates`）上传文件名为 `appcast.xml` 的已签名清单，最后检查固定入口。Windows 发布上传 workflow 生成的 `windows-appcast.xml`，安装包使用 `<环境>-windows-v<版本>` Release；macOS 的 `appcast.xml` 保持不变。
 
 首次托管时，在 GitHub 的 Releases 页面选择 **Draft a new release**，创建通道 Tag，并将 `appcast.xml` 上传至附件区域后发布。后续以同一附件名替换该通道的清单。不要仅将下载链接粘贴进 Release 的说明文本。
 
