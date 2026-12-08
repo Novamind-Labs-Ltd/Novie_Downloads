@@ -27,7 +27,7 @@ Git 中的文件与 GitHub Release 附件是两份独立的内容。提交或推
 
 ### Windows 更新清单
 
-Windows 使用独立的签名清单，不与 macOS 共用（见 Novie_CP_daemon ADR 0147）。Windows 清单作为 `windows-appcast.xml` 上传到同一个通道 Release；安装包放在独立的 `<环境>-windows-v<版本>` Release，例如 `uat-windows-v0.1.3`，不与 macOS 和 Apple Business 的 `<环境>-v<版本>` 混用。
+Windows 使用独立的签名清单，不与 macOS 共用（见 Novie_CP_daemon ADR 0147）。Windows 清单作为 `windows-appcast.xml` 上传到同一个通道 Release；安装包放在独立的 `<环境>-windows-v<版本>` Release，例如 `uat-windows-v0.1.4`，不与 macOS 和 Apple Business 的 `<环境>-v<版本>` 混用。
 
 | 环境 | 仓库中的源文件 | 托管清单的 Release Tag | 客户端固定地址 |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 
 ## 当前 Windows UAT 版本
 
-Novie Desktop APP UAT 0.1.3 适用于 Windows 11 x64。这是第一个支持应用内更新的 Windows UAT 包，从 Novie_CP_daemon main 的 `7477789` 构建，由公开签名 workflow 完成 Authenticode 签名（运行 47967298819），并从固定的 UAT Windows 入口读取独立签名的清单。安装包和校验和见 [UAT Windows 0.1.3 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.3)。更早的 Windows UAT 包没有更新公钥，无法应用内更新，请手动安装一次此版本。
+Novie Desktop APP UAT 0.1.4 适用于 Windows 11 x64，从 Novie_CP_daemon main 的 `79d4b8e` 构建，由公开签名 workflow 完成 Authenticode 签名（运行 47977922783），安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 0.1.4 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.4)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
 
 ## Claude Team 席位浏览器扩展（DEV）
 
