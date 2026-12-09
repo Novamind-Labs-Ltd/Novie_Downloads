@@ -67,7 +67,7 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 
 ## 当前 Windows UAT 版本
 
-Novie Desktop APP UAT 0.1.11 适用于 Windows 11 x64，从 Novie_CP_daemon main 的 `1f119c5` 构建，版本号由签名 workflow 在已发布的 UAT Windows 清单上自动递增（ADR 0148），由公开签名 workflow 完成 Authenticode 签名（运行 48405045961）。安装不会再重叠进行，启动失败会被上报。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.10 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 0.1.11 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.11)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
+Novie Desktop APP UAT 0.1.12 适用于 Windows 11 x64，从 Novie_CP_daemon main 的 `bded3e8` 构建，版本号由签名 workflow 在已发布的 UAT Windows 清单上自动递增（ADR 0148），由公开签名 workflow 完成 Authenticode 签名（运行 48425014181）。安装程序会把每一步写入 `%TEMP%\novie-install.log`，并防止多个安装同时进行。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.11 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 0.1.12 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.12)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
 
 ## Claude Team 席位浏览器扩展（DEV）
 
