@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Novie PROD Windows Updates</title>
+    <link>https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/prod-updates</link>
+    <description>Signed PROD updates for Novie Desktop APP on Windows x64.</description>
+    <language>en</language>
+    <item>
+      <title>Novie Desktop APP PROD 0.1.4 (Windows)</title>
+      <pubDate>Thu, 10 Dec 2026 00:21:45 GMT</pubDate>
+      <sparkle:channel>prod</sparkle:channel>
+      <sparkle:version>0.1.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/prod-windows-v0.1.4/Novie-Desktop-APP-0.1.4-prod-x64-setup.exe" length="87508984" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="2Gk9ijIDy5cfko15q6I1m1oitrXfk/0NwKcNsKJAtGB6WfhV5p9s/SEuiNws+nkWTT+F225fPBFeaMPrWo8aCg==" />
+    </item>
+  </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: LuPpCvJENd796XPeTn4lR9OV0Q1xoB2xDDnR6e+w+GtieWFli2aXhzIwsAhYMUa0ajESq5Kxs5GLqXdOC63SBA==
+length: 1131
+-->

@@ -9,6 +9,7 @@ dev/appcast.xml            DEV macOS 更新清单
 uat/appcast.xml            UAT macOS 更新清单
 uat/windows-appcast.xml    UAT Windows 更新清单
 prod/appcast.xml           PROD macOS 更新清单
+prod/windows-appcast.xml   PROD Windows 更新清单
 ```
 
 各环境使用独立的签名更新清单，发布状态以对应的 `appcast.xml` 和版本 Release 为准。
@@ -32,8 +33,9 @@ Windows 使用独立的签名清单，不与 macOS 共用（见 Novie_CP_daemon 
 | 环境 | 仓库中的源文件 | 托管清单的 Release Tag | 客户端固定地址 |
 | --- | --- | --- | --- |
 | UAT | [uat/windows-appcast.xml](uat/windows-appcast.xml) | `uat-updates` | [UAT Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-updates/windows-appcast.xml) |
+| PROD | [prod/windows-appcast.xml](prod/windows-appcast.xml) | `prod-updates` | [PROD Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/prod-updates/windows-appcast.xml) |
 
-DEV 和 PROD 的 Windows 清单在首次发布时按同样规则创建。Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast` job 在持有该环境签名私钥的 GitHub 环境中生成和签名；不要手工编辑已签名的清单。每个清单最多保留 20 个条目。
+DEV 的 Windows 清单在首次发布时按同样规则创建。Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast` job 在持有该环境签名私钥的 GitHub 环境中生成和签名；不要手工编辑已签名的清单。每个清单最多保留 20 个条目。
 
 这些入口分别更新，不使用全仓库的 `latest` 为客户端选择环境。
 
@@ -68,6 +70,10 @@ Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon
 ## 当前 Windows UAT 版本
 
 Novie Desktop APP UAT 0.1.12 适用于 Windows 11 x64，从 Novie_CP_daemon main 的 `bded3e8` 构建，版本号由签名 workflow 在已发布的 UAT Windows 清单上自动递增（ADR 0148），由公开签名 workflow 完成 Authenticode 签名（运行 48425014181）。安装程序会把每一步写入 `%TEMP%\novie-install.log`，并防止多个安装同时进行。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.11 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 0.1.12 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.12)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
+
+## 当前 Windows PROD 版本
+
+Novie Desktop APP PROD 0.1.4 适用于 Windows 11 x64，是首个 Windows PROD 版本。它从 Novie_CP_daemon main 的 `bded3e8` 构建，使用评审版本号 0.1.4，由公开签名 workflow 完成 Authenticode 签名（运行 48436411857）。安装后会自动启动应用和后台服务，连接 PROD 服务，并从固定的 PROD Windows 入口读取独立签名的清单。安装程序会把每一步写入 `%TEMP%\novie-install.log`。安装包和校验和见 [PROD Windows 0.1.4 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/prod-windows-v0.1.4)。从 DEV 或 UAT 改装 PROD 需要重新配对。
 
 ## Claude Team 席位浏览器扩展（DEV）
 
