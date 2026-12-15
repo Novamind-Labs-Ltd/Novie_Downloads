@@ -6,6 +6,15 @@
     <description>Signed UAT updates for Novie Desktop APP on Windows x64.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.19 (Windows)</title>
+      <pubDate>Mon, 14 Dec 2026 22:52:07 GMT</pubDate>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.19</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-windows-v1.0.19/Novie-Desktop-APP-1.0.19-uat-x64-setup.exe" length="87506440" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="gcbRkbIdzJhFaFGZExV1TButwyDTuU2CCq0GCVwKVU+XgfBaQwgu+l6T4Hw2OT+jZjKqXpyJ5eYMKWXnrEeJBQ==" />
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 0.1.12 (Windows)</title>
       <pubDate>Wed, 09 Dec 2026 23:12:04 GMT</pubDate>
       <sparkle:channel>uat</sparkle:channel>
@@ -98,6 +107,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bgIRzYMSQBXB3r0ybiyxAPBVcZYCXOUC/qDXvSdJxlVRg78KWVkEcV2hGNO/XLd6qVQsWRRNTMu9fLcC0t3/Bg==
-length: 7520
+edSignature: EcqDbkisN73F8NaGIwKzf3+YwuUY8tqBztfQAISuRdSVg54mSpYp1Ci1HNZ6Wh4WEZl5gMHyQhSC0hQCtvUFCQ==
+length: 8234
 -->

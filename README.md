@@ -63,13 +63,13 @@ Novie Desktop APP DEV 1.0.30 适用于 macOS 14 或更高版本的 Apple Silicon
 
 ## 当前 UAT 版本
 
-Novie Desktop APP UAT 1.0.18 适用于 macOS 14 或更高版本的 Apple Silicon Mac。此包从 `codex/nov-6927-workload-diagnostic-format` 的 `5bc2043` 构建，基于 `feat/daemon-memory-hooks-zcb`，包含 Memory Hooks 和会话 Workload 绑定，并将工作负载诊断统一显示为 `Stage : CODE`，例如 `Complete : OK` 和 `Transport : REQUEST_FAILED`。原始诊断导出及缺少后台诊断时的 uiCode 兜底保持不变。
+Novie Desktop APP UAT 1.0.19 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows UAT 1.0.19 由同一次 `desktop-release` 运行（49411039445）从 Novie_CP_daemon main 的 `e955013` 构建，两个平台使用同一个版本号（ADR 0153）。每次手动打开都会注册后台 Agent；安装界面可一键移到「应用程序」；移除了旧的「Finish upgrading」Novie Control 界面；会安装 Control Plane 下发的 Desktop 版本（包括降级）。此版本号与 2026-12-03 撤回的 UAT 1.0.19 相同，已安装那个撤回版本的电脑不会收到这次更新，需要手动安装一次。
 
-安装包已完成 Developer ID 签名、公证和 stapling。安装包、校验和和来源记录见 [UAT 1.0.18 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.18)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
+安装包已完成 Developer ID 签名、公证和 stapling，同一安装包也发布在 `https://desktop.novamindlabs.ai/releases/uat/v1.0.19/Novie-1.0.19-arm64.dmg`。安装包、校验和和来源记录见 [UAT 1.0.19 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.19)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
 
 ## 当前 Windows UAT 版本
 
-Novie Desktop APP UAT 0.1.12 适用于 Windows 11 x64，从 Novie_CP_daemon main 的 `bded3e8` 构建，版本号由签名 workflow 在已发布的 UAT Windows 清单上自动递增（ADR 0148），由公开签名 workflow 完成 Authenticode 签名（运行 48425014181）。安装程序会把每一步写入 `%TEMP%\novie-install.log`，并防止多个安装同时进行。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.11 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 0.1.12 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v0.1.12)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
+Novie Desktop APP UAT 1.0.19 适用于 Windows 11 x64，与 macOS UAT 1.0.19 由同一次 `desktop-release` 运行（49411039445）从 Novie_CP_daemon main 的 `e955013` 构建，版本号由 Windows 签名 gate 在 UAT macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153），Windows 自此从 0.1.x 改用共享的 1.0.x 版本线。安装程序会重试无法替换的文件；应用会安装 Control Plane 下发的 Desktop 版本（包括降级）。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.12 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 1.0.19 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v1.0.19)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
 
 ## 当前 Windows PROD 版本
 
