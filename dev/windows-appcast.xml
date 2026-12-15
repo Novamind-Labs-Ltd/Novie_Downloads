@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Novie DEV Windows Updates</title>
+    <link>https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-updates</link>
+    <description>Signed DEV updates for Novie Desktop APP on Windows x64.</description>
+    <language>en</language>
+    <item>
+      <title>Novie Desktop APP DEV 1.0.31 (Windows)</title>
+      <pubDate>Tue, 15 Dec 2026 00:45:30 GMT</pubDate>
+      <sparkle:channel>dev</sparkle:channel>
+      <sparkle:version>1.0.31</sparkle:version>
+      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-windows-v1.0.31/Novie-Desktop-APP-1.0.31-x64-setup.exe" length="87530024" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="zjjAiPznN8wD7/iTVkR4Li82cjUn5iiO9wZFhuKdkYmxS5SWxPE7fccq+aX66p9qZF007nnqRrzI6bFACR7BBA==" />
+    </item>
+  </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: H+FtUq05VDEXjVVwPn4ZQtyw1Fgq9iKd9th+E4ZBqlfrbZ+zfbAZmCCVU2gS85xSq65G68ELkJAODy8Cq6m0Cw==
+length: 1125
+-->
