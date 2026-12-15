@@ -32,10 +32,11 @@ Windows 使用独立的签名清单，不与 macOS 共用（见 Novie_CP_daemon 
 
 | 环境 | 仓库中的源文件 | 托管清单的 Release Tag | 客户端固定地址 |
 | --- | --- | --- | --- |
+| DEV | [dev/windows-appcast.xml](dev/windows-appcast.xml) | `dev-updates` | [DEV Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-updates/windows-appcast.xml) |
 | UAT | [uat/windows-appcast.xml](uat/windows-appcast.xml) | `uat-updates` | [UAT Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-updates/windows-appcast.xml) |
 | PROD | [prod/windows-appcast.xml](prod/windows-appcast.xml) | `prod-updates` | [PROD Windows 更新入口](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/prod-updates/windows-appcast.xml) |
 
-DEV 的 Windows 清单在首次发布时按同样规则创建。Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast` job 在持有该环境签名私钥的 GitHub 环境中生成和签名；不要手工编辑已签名的清单。每个清单最多保留 20 个条目。
+Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast` job 在持有该环境签名私钥的 GitHub 环境中生成和签名；不要手工编辑已签名的清单。每个清单最多保留 20 个条目。
 
 这些入口分别更新，不使用全仓库的 `latest` 为客户端选择环境。
 
@@ -59,7 +60,11 @@ DEV 的 Windows 清单在首次发布时按同样规则创建。Windows 清单�
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.30 适用于 macOS 14 或更高版本的 Apple Silicon Mac。此测试包从已合入最新 main 的 `feat/daemon-memory-hooks-zcb` 提交 `1ca4825` 构建，包含会话绑定的 Memory Workload 选择、设置和诊断、统一的 Observing 文案，以及主线的闲置事件更新恢复和 30 秒待更新回退检查。安装包、校验和和来源记录在 [DEV 1.0.30 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.30) 下载，客户端从固定的 DEV 入口读取签名清单。
+Novie Desktop APP DEV 1.0.31 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.31 由同一次 `desktop-release` 运行（49430103103）从 Novie_CP_daemon main 的 `dd8d34a` 构建，两个平台使用同一个版本号（ADR 0153）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单首次由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155），不再依赖本机私钥。安装包、校验和和来源记录在 [DEV 1.0.31 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.31) 下载，客户端从固定的 DEV 入口读取签名清单。
+
+## 当前 Windows DEV 版本
+
+Novie Desktop APP DEV 1.0.31 适用于 Windows 11 x64，与 macOS DEV 1.0.31 由同一次 `desktop-release` 运行（49430103103）从 `dd8d34a` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。这是首个 DEV Windows 清单，安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单。安装包和校验和见 [DEV Windows 1.0.31 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.31)。
 
 ## 当前 UAT 版本
 

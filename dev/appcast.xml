@@ -7,6 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Novie Control DEV updates for macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP DEV 1.0.31</title>
+      <pubDate>Tue, 15 Dec 2026 00:50:26 GMT</pubDate>
+      <sparkle:channel>dev</sparkle:channel>
+      <sparkle:version>1.0.31</sparkle:version>
+      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-v1.0.31/Novie-1.0.31-arm64.dmg" length="47082158" type="application/octet-stream" sparkle:edSignature="+j3D0F4ngb2vVeY2te4+1+UsKtJB+jp7evUiI0T0FYHqQJ1l9FCD3o7LAxG7YoJ2TbRyo4+ascakQcCJTG+LCg=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP DEV 1.0.30</title>
       <pubDate>Wed, 18 Nov 2026 20:43:08 GMT</pubDate>
       <description>Development build of the Memory Hooks feature integrated with main: session-bound workload selection and diagnostics, consistent Observing copy, and prepared-update idle-event recovery with a thirty-second fallback.</description>
@@ -198,6 +208,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7Y+2mPctDWsPAGlaVfWoZZeqQzb8IhMvl+xoNjN1Gp9fa7aKj7GEBP+/f1JxEYQV2JUSXoaA0a3OlFsjfaJiCA==
-length: 16077
+edSignature: ZZ5At0mCUk+34YdYs7vt3Y2T7TubaysfxfE4XZCbqycLiysq68gee9Q7eaivstCjq4pi7PwotNqaQCteChB8CA==
+length: 16816
 -->
