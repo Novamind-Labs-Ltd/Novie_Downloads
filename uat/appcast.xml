@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed UAT updates for Novie Control on macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.19</title>
+      <pubDate>Mon, 14 Dec 2026 23:27:49 GMT</pubDate>
+      <description>Registers the Background Agent on every manual opening, moves Novie to Applications in one click, removes the legacy Finish upgrading screen, and installs the Desktop version Control Plane offers. Built with Windows 1.0.19 from source e955013.</description>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.19</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v1.0.19/Novie-1.0.19-arm64.dmg" length="47081857" type="application/octet-stream" sparkle:edSignature="gBZLznlp9wY139mN2yFj82eQ9B9m3/tFvkxRlhNblefPQUruV/Bukxy+PQ0wl3rP+nU7EP/jIqEKNMKSLBwdCw=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 1.0.18</title>
       <pubDate>Wed, 02 Dec 2026 22:14:41 GMT</pubDate>
       <description>Displays workload diagnostics consistently as Stage : CODE, including Complete : OK. Built from source 5bc2043.</description>
@@ -207,6 +218,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fXihgLKdaUOyDTIe4Og7Ov1Gtd5gjwIuNx7E6YtwCdlvWKRyfJELHqqnfppuOJZhMGK5lmI15m5beJajvsWeBg==
-length: 16392
+edSignature: P27YAOEh5Iqi4+BN1HFMh0JxM2/TJ/l1zmwqruXUnlekf0NCiPCiR2Zd08TwKEKdujOxEXvk4xc5pbo+mex1Bw==
+length: 17408
 -->
