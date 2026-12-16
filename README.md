@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.31 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.31 由同一次 `desktop-release` 运行（49430103103）从 Novie_CP_daemon main 的 `dd8d34a` 构建，两个平台使用同一个版本号（ADR 0153）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单首次由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155），不再依赖本机私钥。安装包、校验和和来源记录在 [DEV 1.0.31 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.31) 下载，客户端从固定的 DEV 入口读取签名清单。
+Novie Desktop APP DEV 1.0.32 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.32 由同一次 `desktop-release` 运行（49773767778）从 Novie_CP_daemon main 的 `8a419ec` 构建，两个平台使用同一个版本号（ADR 0153）。上传的遥测会带上 AI 工具账号身份（NOV-7376）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.32 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.32) 下载，客户端从固定的 DEV 入口读取签名清单。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.31 适用于 Windows 11 x64，与 macOS DEV 1.0.31 由同一次 `desktop-release` 运行（49430103103）从 `dd8d34a` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。这是首个 DEV Windows 清单，安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单。安装包和校验和见 [DEV Windows 1.0.31 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.31)。
+Novie Desktop APP DEV 1.0.32 适用于 Windows 11 x64，与 macOS DEV 1.0.32 由同一次 `desktop-release` 运行（49773767778）从 `8a419ec` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。上传的遥测会带上 AI 工具账号身份（NOV-7376）。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装 DEV 1.0.31 的电脑会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.32 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.32)。
 
 ## 当前 UAT 版本
 
