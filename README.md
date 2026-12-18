@@ -68,13 +68,15 @@ Novie Desktop APP DEV 1.0.35 适用于 Windows 11 x64，与 macOS DEV 1.0.35 由
 
 ## 当前 UAT 版本
 
-Novie Desktop APP UAT 1.0.21 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows UAT 1.0.21 由同一次 `desktop-release` 运行（50170972036）从 Novie_CP_daemon main 的 `097056a` 构建，两个平台使用同一个版本号（ADR 0153）。新增 Novie 浏览器扩展及其原生消息宿主（NOV-7377）；各环境自动配置连接器，空闲但未配置的连接器提供「Configure」（NOV-7383、NOV-7382）；新增本机 AI 应用扫描（NOV-7073）；浏览器扩展账号检查失败后按退避间隔重试（NOV-7398）。UAT 1.0.20 已于 2026-12-18 撤回（NOV-7426），本版取代它；清单中仍保留 1.0.20 条目，仅用于版本号递增（NOV-7427），客户端只会更新到最高的 1.0.21。已安装 UAT 1.0.19 或 1.0.20 的电脑会通过后台更新收到此版本；已安装 2026-12-03 撤回的那个 1.0.19 的电脑，请手动安装一次。
+2026-12-18 已从 UAT 更新清单撤回 UAT 1.0.20 和 1.0.21（NOV-7455），macOS 和 Windows 清单恢复为以 1.0.19 为最新版本的已签名版本。已安装 1.0.20 或 1.0.21 的电脑不会自动降级；这两个版本的 Release 和安装包保留，仅不再通过更新推送。下一个 UAT 版本需使用 1.0.22 或更高版本号。
 
-安装包已完成 Developer ID 签名、公证和 stapling，同一安装包也发布在 `https://desktop.novamindlabs.ai/releases/uat/v1.0.21/Novie-1.0.21-arm64.dmg`。安装包、校验和和来源记录见 [UAT 1.0.21 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.21)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
+Novie Desktop APP UAT 1.0.19 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows UAT 1.0.19 由同一次 `desktop-release` 运行（49411039445）从 Novie_CP_daemon main 的 `e955013` 构建，两个平台使用同一个版本号（ADR 0153）。每次手动打开都会注册后台 Agent；安装界面可一键移到「应用程序」；移除了旧的「Finish upgrading」Novie Control 界面；会安装 Control Plane 下发的 Desktop 版本（包括降级）。此版本号与 2026-12-03 撤回的 UAT 1.0.19 相同，已安装那个撤回版本的电脑不会收到这次更新，需要手动安装一次。
+
+安装包已完成 Developer ID 签名、公证和 stapling，同一安装包也发布在 `https://desktop.novamindlabs.ai/releases/uat/v1.0.19/Novie-1.0.19-arm64.dmg`。安装包、校验和和来源记录见 [UAT 1.0.19 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.19)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
 
 ## 当前 Windows UAT 版本
 
-Novie Desktop APP UAT 1.0.21 适用于 Windows 11 x64，与 macOS UAT 1.0.21 由同一次 `desktop-release` 运行（50170972036）从 Novie_CP_daemon main 的 `097056a` 构建，版本号由 Windows 签名 gate 在 UAT macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。新增 Novie 浏览器扩展及其原生消息宿主（NOV-7377）、自动配置连接器（NOV-7383、NOV-7382）、本机 AI 应用扫描（NOV-7073）和浏览器扩展账号检查退避重试（NOV-7398）。UAT 1.0.20 已撤回（NOV-7426），本版取代它。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.12、1.0.19 或 1.0.20 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 1.0.21 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v1.0.21)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
+Novie Desktop APP UAT 1.0.19 适用于 Windows 11 x64，与 macOS UAT 1.0.19 由同一次 `desktop-release` 运行（49411039445）从 Novie_CP_daemon main 的 `e955013` 构建，版本号由 Windows 签名 gate 在 UAT macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153），Windows 自此从 0.1.x 改用共享的 1.0.x 版本线。安装程序会重试无法替换的文件；应用会安装 Control Plane 下发的 Desktop 版本（包括降级）。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.12 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 1.0.19 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v1.0.19)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
 
 ## 当前 Windows PROD 版本
 
