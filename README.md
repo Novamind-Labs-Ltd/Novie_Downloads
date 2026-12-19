@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.35 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.35 由同一次 `desktop-release` 运行（50160503600）从 Novie_CP_daemon main 的 `097056a` 构建，两个平台使用同一个版本号（ADR 0153）。本版只修复发布流程：更新清单签名时用只读 workflow token 读取 Novie_Downloads 当前清单（NOV-7412、NOV-7419），应用功能与 1.0.34 相同。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.35 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.35) 下载，客户端从固定的 DEV 入口读取签名清单。
+Novie Desktop APP DEV 1.0.36 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.36 由同一次 `desktop-release` 运行（50440883627）从 Novie_CP_daemon main 的 `1236b9e` 构建，两个平台使用同一个版本号（ADR 0153）。本版合并 Memory hooks 分支并保留原生工作负载切换（NOV-7461），在 Claude Code 和 Codex 发送前拦截敏感 prompt（NOV-7414、ADR 0161），修复 projectId 为空的 prompt 策略（NOV-7313），并升级 grpc（NOV-7430）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.36 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.36) 下载，客户端从固定的 DEV 入口读取签名清单。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.35 适用于 Windows 11 x64，与 macOS DEV 1.0.35 由同一次 `desktop-release` 运行（50160503600）从 `097056a` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版只修复发布流程（NOV-7412、NOV-7419），应用功能与 1.0.34 相同。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装 DEV 1.0.31 至 1.0.34 的电脑会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.35 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.35)。
+Novie Desktop APP DEV 1.0.36 适用于 Windows 11 x64，与 macOS DEV 1.0.36 由同一次 `desktop-release` 运行（50440883627）从 `1236b9e` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版包含 Memory hooks 合并（NOV-7461）、发送前 prompt 拦截（NOV-7414）、prompt 策略修复（NOV-7313）和 grpc 升级（NOV-7430）。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.36 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.36)。
 
 ## 当前 UAT 版本
 
