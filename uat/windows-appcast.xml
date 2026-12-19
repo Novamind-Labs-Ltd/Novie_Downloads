@@ -6,6 +6,24 @@
     <description>Signed UAT updates for Novie Desktop APP on Windows x64.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.21 (Windows)</title>
+      <pubDate>Thu, 17 Dec 2026 22:30:32 GMT</pubDate>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.21</sparkle:version>
+      <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-windows-v1.0.21/Novie-Desktop-APP-1.0.21-uat-x64-setup.exe" length="98237272" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="QUmndsDnCseAiwe+MIdGSD+AGRQX0kjwFCkfFkfad/BsoQMQH7bEIl0aJXGDL3SzSS9kZXMJCUjcRZe1ee6BBg==" />
+    </item>
+    <item>
+      <title>Novie Desktop APP UAT 1.0.20 (Windows)</title>
+      <pubDate>Wed, 16 Dec 2026 09:56:24 GMT</pubDate>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.20</sparkle:version>
+      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-windows-v1.0.20/Novie-Desktop-APP-1.0.20-uat-x64-setup.exe" length="87508296" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="wEsXmLh6MuBC9p/kqViYN+NWOd9rNA29ivoLebAz8lDQ2NMJ/IMGSFRDJByzA+yOk0zq1PaOC09ONuHh6g8ACA==" />
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 1.0.19 (Windows)</title>
       <pubDate>Mon, 14 Dec 2026 22:52:07 GMT</pubDate>
       <sparkle:channel>uat</sparkle:channel>
@@ -107,6 +125,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: EcqDbkisN73F8NaGIwKzf3+YwuUY8tqBztfQAISuRdSVg54mSpYp1Ci1HNZ6Wh4WEZl5gMHyQhSC0hQCtvUFCQ==
-length: 8234
+edSignature: RcOn6K0ZOrzqm3Gd24ywwy865zF9ho/Moin0/r7qkfgxjyRWyDVJh0l0gF67ixyshMaMpT2CtFgxXrmOc3ZqCw==
+length: 9662
 -->
