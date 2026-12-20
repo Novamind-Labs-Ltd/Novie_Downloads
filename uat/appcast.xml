@@ -7,6 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed UAT updates for Novie Control on macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP UAT 1.0.22</title>
+      <pubDate>Sat, 19 Dec 2026 20:20:02 GMT</pubDate>
+      <sparkle:channel>uat</sparkle:channel>
+      <sparkle:version>1.0.22</sparkle:version>
+      <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v1.0.22/Novie-1.0.22-arm64.dmg" length="59236005" type="application/octet-stream" sparkle:edSignature="EPMgVHEVsVHPCtgwlyj/nhfYuyT4wZt2XoPZsMUPmKzt9IHk6mUfE0C7/EKHSByEPHiQKi6wdrCD0u6uQ93rCA=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP UAT 1.0.21</title>
       <pubDate>Thu, 17 Dec 2026 22:35:42 GMT</pubDate>
       <sparkle:channel>uat</sparkle:channel>
@@ -206,18 +216,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v1.0.0/Novie-1.0.0-arm64.dmg" length="27653549" type="application/octet-stream" sparkle:edSignature="ciw+qoNb0hhZkqsd/Mn05wgP/pz/o59+BK1CKzV6bh4aDdTaBQBUOd6+LDn45bmXgO1Hy6SjrD0NLjL+1gT8Dg=="></enclosure>
     </item>
-    <item>
-      <title>Novie Control UAT 0.0.131</title>
-      <pubDate>Tue, 10 Nov 2026 21:46:58 GMT</pubDate>
-      <sparkle:channel>uat</sparkle:channel>
-      <sparkle:version>0.0.131</sparkle:version>
-      <sparkle:shortVersionString>0.0.131</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/uat-v0.0.131/Novie-0.0.131-arm64.dmg" length="27653555" type="application/octet-stream" sparkle:edSignature="kHE81btxoL7LvLK4PfQiZXsEgcNBIa/rqTbE80AZAIjkn6sw61+tiX8zW2ThXunB67viR/94AIrQxTTjMFtnDw=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ac/RUtqmBc9Fi1InwjNaEYQ0ju/iw42FDrK/rMOxYgRh20+oeSmKpup+gKiNdb+z0MBgKdjlpUIbQU6tN1BhDA==
-length: 17406
+edSignature: dzXQSaM4xlJzG1pxpn4bDLeQUFUcQuLRUbDSfrz6OBGjE/z+NyyfbLmeIhRsK0VyBz4UCXU8mulYXakpqBU/BQ==
+length: 17405
 -->
