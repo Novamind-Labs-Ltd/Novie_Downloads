@@ -99,3 +99,22 @@ Novie Desktop APP PROD 0.1.4 适用于 Windows 11 x64，是首个 Windows PROD �
 **固定通道附件必须允许更新。** 如果仓库对新 Release 启用了 Immutable releases，发布后的附件不能替换；不要发布会被锁定的通道清单。应先将清单托管改为 GitHub Pages 或其他支持更新的固定入口，并同步修改客户端配置。安装包的版本 Release 可以保持不可变。
 
 参考：[Sparkle 发布文档](https://sparkle-project.org/documentation/publishing/)、[GitHub Release 管理](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)、[GitHub 不可变 Release](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases)。
+
+## 自动校验
+
+每个 PR 和推送到 `main` 的提交都会运行 `Validate feeds` workflow（`.github/workflows/validate-feeds.yml`），检查以下内容：
+
+- 每个 `appcast.xml` 和 `windows-appcast.xml` 都是合法的 XML，并声明了 Sparkle namespace。
+- 每个清单最多 20 个条目，版本号不重复，`sparkle:channel` 与所在目录一致。
+- 每个条目都有 `pubDate`、版本号和硬件要求：macOS 是 `arm64`，Windows 是 `x64`，Windows 条目还要带 `sparkle:os="windows"`。
+- `enclosure` 的 `length` 是正整数，`sparkle:edSignature` 是 64 字节签名的 base64，下载地址只指向本仓库的 Release。macOS 的 Tag 是 `<环境>-v<版本>`，Windows 的 Tag 是 `<环境>-windows-v<版本>`。
+- 浏览器扩展的每个 zip 都有 `.sha256`，且哈希一致。
+
+提交前可以在本地运行：
+
+```bash
+python3 -m unittest discover -s scripts
+python3 scripts/validate_feeds.py
+```
+
+校验不会下载安装包，也不会检查 Release 附件是否存在，这两项仍按「发布顺序」人工确认。
