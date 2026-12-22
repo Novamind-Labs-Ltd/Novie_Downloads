@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.37 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.37 由同一次 `desktop-release` 运行（51170281413）从 Novie_CP_daemon 的 `5744711` 构建，两个平台使用同一个版本号（ADR 0153）。`5744711` 是 NOV-7515 改动合并 `dev` 后的测试分支（保存在 `chenbinzhou/nov-7515-dev-1.0.37-build`），NOV-7515 本身仍在 PR #306 中评审。本版新增：每次登录 Mac 时自动在菜单栏显示 Novie 图标且不弹出面板，首次运行的欢迎页会说明这一点以及在“系统设置 > 通用 > 登录项”中关闭的方法（NOV-7515、ADR 0164）；同时包含 `dev` 上工具遥测中的 MCP 工具名和会话工作负载（NOV-7046、ADR 0162）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.37 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.37) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
+Novie Desktop APP DEV 1.0.38 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.38 由同一次 `desktop-release` 运行（51185576048）从 Novie_CP_daemon 的 `0220a9b` 构建，两个平台使用同一个版本号（ADR 0153）。`0220a9b` 是 DEV 1.0.37 的测试分支加上 NOV-7515 修复（保存在 `chenbinzhou/nov-7515-dev-1.0.38-build`），NOV-7515 本身仍在 PR #306 中评审。本版修复：DEV 1.0.37 在重启 Mac 后会打开后台更新用的副本，显示“Move to Applications”且后台服务无法启动；现在副本被直接打开时会转交给“应用程序”中的正式 App，只显示菜单栏图标（NOV-7515、ADR 0164 第 6 条）。其余与 1.0.37 相同：每次登录时在菜单栏显示 Novie 图标（NOV-7515、ADR 0164），并包含 `dev` 上工具遥测中的 MCP 工具名和会话工作负载（NOV-7046、ADR 0162）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.38 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.38) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.37 适用于 Windows 11 x64，与 macOS DEV 1.0.37 由同一次 `desktop-release` 运行（51170281413）从 `5744711` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版新增：安装程序会在每次登录 Windows 时启动应用并只在通知区域显示 Novie 图标、不弹出面板，安装确认页会说明这一点以及在“设置 > 应用 > 启动”中关闭的方法（NOV-7515、ADR 0164）；同时包含工具遥测中的 MCP 工具名和会话工作负载（NOV-7046）。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.37 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.37)。
+Novie Desktop APP DEV 1.0.38 适用于 Windows 11 x64，与 macOS DEV 1.0.38 由同一次 `desktop-release` 运行（51185576048）从 `0220a9b` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的修复只涉及 macOS，Windows 应用除版本号外与 DEV 1.0.37 相同：安装程序会在每次登录 Windows 时启动应用并只在通知区域显示 Novie 图标、不弹出面板，安装确认页会说明这一点以及在“设置 > 应用 > 启动”中关闭的方法（NOV-7515、ADR 0164）；同时包含工具遥测中的 MCP 工具名和会话工作负载（NOV-7046）。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.38 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.38)。
 
 ## 当前 UAT 版本
 
