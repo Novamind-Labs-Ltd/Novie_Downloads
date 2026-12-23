@@ -7,6 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Novie Control DEV updates for macOS.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP DEV 1.0.40</title>
+      <pubDate>Wed, 23 Dec 2026 01:18:44 GMT</pubDate>
+      <sparkle:channel>dev</sparkle:channel>
+      <sparkle:version>1.0.40</sparkle:version>
+      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-v1.0.40/Novie-1.0.40-arm64.dmg" length="59290100" type="application/octet-stream" sparkle:edSignature="LiYMnhqOn7+5YxTZXQnpaZ35395YbiC5ST8zeoOF4O6tnP5gE7HiLAMLQwP+12I3PbWHFGLX4TG7DV7JJs0WAA=="></enclosure>
+    </item>
+    <item>
       <title>Novie Desktop APP DEV 1.0.39</title>
       <pubDate>Tue, 22 Dec 2026 23:56:00 GMT</pubDate>
       <sparkle:channel>dev</sparkle:channel>
@@ -204,18 +214,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-v1.0.21/Novie-1.0.21-arm64.dmg" length="46430783" type="application/octet-stream" sparkle:edSignature="epjxLvSe3/NR7cGSjd3TSTP62px5IOkZuKRpv5Hup5ICk0yGVr8EGA/sC+slylljj9pZNr8/d9Op3v0U6IgPCw=="></enclosure>
     </item>
-    <item>
-      <title>Novie Desktop APP DEV 1.0.20</title>
-      <pubDate>Tue, 17 Nov 2026 09:02:23 GMT</pubDate>
-      <sparkle:channel>dev</sparkle:channel>
-      <sparkle:version>1.0.20</sparkle:version>
-      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-v1.0.20/Novie-1.0.20-arm64.dmg" length="46429690" type="application/octet-stream" sparkle:edSignature="/jU1zhHERT8rHUAV+8Bey8M1bK5O0InxpGrSfq+aQeHyy7BNCPUp45mEudBYHC0S9DeQQe8Y84JDXYqGjb0vBQ=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ++tliD2KaggTmF6zbUhlpAARNonIGtybMVQRm/jcpytoZVanpMBEboBhqGdLbbDqzjQY0M9bB4k5lxOVLg64Dg==
+edSignature: XzyuukWmUUGbf7HWJABKLI6hP/l0IArRTywOwc+lKzVu1t2czSs8W8XnckZm2eDrcYlW6nKcJlyPX9gy8ZI/AQ==
 length: 17392
 -->
