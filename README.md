@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.42 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.42 由同一次 `desktop-release` 运行（52278511768）从 Novie_CP_daemon `dev` 分支的 `f4b58cc` 构建，两个平台使用同一个版本号（ADR 0153）。本版把发送前的提示词检查从 3 条临时规则换成与 AI Gateway、MCP 相同的共享检测库（NOV-7579、ADR 0165）：邮箱地址和标注为禁止外发的内容仍会被拦截；身份证号（CNIC）、银行卡号、API 密钥等其他类别能识别但暂不拦截；`git@github.com` 这类文本不再被误拦。这项检查需要设备上已安装受管的提示词 hook。另外修复两处更新问题：Novie 关闭后，后台服务继续使用已安装的正式 App（NOV-7577）；更新后即使锁仍被占用，也会替换更新用的副本（NOV-7578）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.42 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.42) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
+Novie Desktop APP DEV 1.0.43 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.43 由同一次 `desktop-release` 运行（52395872913）从 Novie_CP_daemon `dev` 分支的 `d455466` 构建，两个平台使用同一个版本号（ADR 0153）。本版修复 Claude Code 连不回来的问题（NOV-7584、ADR 0166）：在不同版本之间换装后，`~/.claude/settings.json` 可能只剩一行 `OTEL_LOG_TOOL_DETAILS`，旧版会把它当成用户自己的设置而一直跳过 Claude Code，设备仍显示在线却采集不到活动；现在后台服务会在约 2 分钟内清掉它并重新接上，卸载时也不再留下这一行。只要还有其他遥测设置，仍视为用户自己的配置，不会改动。已经打开的 Claude 可能需要重启一次。其余与 1.0.42 相同。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.43 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.43) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.42 适用于 Windows 11 x64，与 macOS DEV 1.0.42 由同一次 `desktop-release` 运行（52278511768）从 `f4b58cc` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的后台服务已包含共享敏感数据检测库（NOV-7579、ADR 0165），但 Windows 目前没有提示词 hook，所以不会检查或拦截提示词；其余修复只涉及 macOS。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.42 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.42)。
+Novie Desktop APP DEV 1.0.43 适用于 Windows 11 x64，与 macOS DEV 1.0.43 由同一次 `desktop-release` 运行（52395872913）从 `d455466` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版包含同一处 Claude Code 重新连接修复（NOV-7584、ADR 0166），其余与 1.0.42 相同；这项修复只在 macOS 上做过实机验证。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.43 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.43)。
 
 ## 当前 UAT 版本
 
