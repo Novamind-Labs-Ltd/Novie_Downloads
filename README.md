@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.41 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.41 由同一次 `desktop-release` 运行（51233035125）从 Novie_CP_daemon 的 `4a1b2bc` 构建，两个平台使用同一个版本号（ADR 0153）。`4a1b2bc` 是 DEV 1.0.40 的测试分支加上 NOV-7515 的又一处修复（保存在 `chenbinzhou/nov-7515-dev-1.0.41-build`），NOV-7515 本身仍在 PR #306 中评审。本版修复：通过 App 菜单卸载后重新安装，开机自启不会恢复；现在卸载时会连同登录项一起重置“已设置过”的记录，重装后首次从“应用程序”启动会重新开启登录项，并在系统日志 `com.novie.app`（类别 `LoginItem`）中记录每次判断（NOV-7515、ADR 0164 第 5 条）。其余与 1.0.40 相同：开机时后台更新用的副本以新实例打开正式 App 后退出；副本与正式 App 版本不一致时会被重新复制；每次登录时在菜单栏显示 Novie 图标（NOV-7515、ADR 0164），并包含 `dev` 上工具遥测中的 MCP 工具名和会话工作负载（NOV-7046、ADR 0162）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.41 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.41) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
+Novie Desktop APP DEV 1.0.42 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.42 由同一次 `desktop-release` 运行（52278511768）从 Novie_CP_daemon `dev` 分支的 `f4b58cc` 构建，两个平台使用同一个版本号（ADR 0153）。本版把发送前的提示词检查从 3 条临时规则换成与 AI Gateway、MCP 相同的共享检测库（NOV-7579、ADR 0165）：邮箱地址和标注为禁止外发的内容仍会被拦截；身份证号（CNIC）、银行卡号、API 密钥等其他类别能识别但暂不拦截；`git@github.com` 这类文本不再被误拦。这项检查需要设备上已安装受管的提示词 hook。另外修复两处更新问题：Novie 关闭后，后台服务继续使用已安装的正式 App（NOV-7577）；更新后即使锁仍被占用，也会替换更新用的副本（NOV-7578）。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.42 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.42) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.41 适用于 Windows 11 x64，与 macOS DEV 1.0.41 由同一次 `desktop-release` 运行（51233035125）从 `4a1b2bc` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的修复只涉及 macOS，Windows 应用除版本号外与 DEV 1.0.40 相同：安装程序会在每次登录 Windows 时启动应用并只在通知区域显示 Novie 图标、不弹出面板，安装确认页会说明这一点以及在“设置 > 应用 > 启动”中关闭的方法（NOV-7515、ADR 0164）；同时包含工具遥测中的 MCP 工具名和会话工作负载（NOV-7046）。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.41 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.41)。
+Novie Desktop APP DEV 1.0.42 适用于 Windows 11 x64，与 macOS DEV 1.0.42 由同一次 `desktop-release` 运行（52278511768）从 `f4b58cc` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的后台服务已包含共享敏感数据检测库（NOV-7579、ADR 0165），但 Windows 目前没有提示词 hook，所以不会检查或拦截提示词；其余修复只涉及 macOS。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.42 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.42)。
 
 ## 当前 UAT 版本
 

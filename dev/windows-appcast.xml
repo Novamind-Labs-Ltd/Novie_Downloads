@@ -6,6 +6,15 @@
     <description>Signed DEV updates for Novie Desktop APP on Windows x64.</description>
     <language>en</language>
     <item>
+      <title>Novie Desktop APP DEV 1.0.42 (Windows)</title>
+      <pubDate>Mon, 28 Dec 2026 11:00:47 GMT</pubDate>
+      <sparkle:channel>dev</sparkle:channel>
+      <sparkle:version>1.0.42</sparkle:version>
+      <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
+      <sparkle:hardwareRequirements>x64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/download/dev-windows-v1.0.42/Novie-Desktop-APP-1.0.42-x64-setup.exe" length="101761944" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="iFrfjMhxBKjM0JOzGFRG/bY6GGxRn3H1ICveV/jm/BLfGZW3+YIRk+lvBmohQS3oNm8v0CfGAbmfyUfMOnKUAQ==" />
+    </item>
+    <item>
       <title>Novie Desktop APP DEV 1.0.41 (Windows)</title>
       <pubDate>Wed, 23 Dec 2026 03:15:52 GMT</pubDate>
       <sparkle:channel>dev</sparkle:channel>
@@ -107,6 +116,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: gMl/GDKDYYpJOkcJotdbF/LemJ5lWf64XHsHPJ8srp4napyeUdtbd9pfDyYtjYAvjGz/qHdDDyX/S53BkzxqBg==
-length: 8225
+edSignature: /LMpH9bt6W1mhdHhGCuemZV9siuBKL/Ef7GIcvyNNDamoDQouNps/XYhjkizjMIMEhiTRthQejgXbZ443QT5Dg==
+length: 8936
 -->
