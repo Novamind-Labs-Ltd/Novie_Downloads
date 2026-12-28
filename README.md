@@ -68,13 +68,13 @@ Novie Desktop APP DEV 1.0.41 适用于 Windows 11 x64，与 macOS DEV 1.0.41 由
 
 ## 当前 UAT 版本
 
-Novie Desktop APP UAT 1.0.23 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows UAT 1.0.23 由同一次 `desktop-release` 运行（50932691924）从 Novie_CP_daemon main 的 `9182391` 构建，两个平台使用同一个版本号（ADR 0153）。本版新增诊断记录：记录桌面端显示“暂时不可用”的原因，以及 Ingest 上传导致设备授权失败的原因（NOV-7497）；应用功能与 1.0.22 相同。ADR 0162 工具遥测改动在构建前已回退，不包含在本版中。已安装 UAT 1.0.19 至 1.0.22 的电脑会通过后台更新收到此版本；已安装 2026-12-03 撤回的那个 1.0.19 的电脑，请手动安装一次。
+Novie Desktop APP UAT 1.0.24 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows UAT 1.0.24 由同一次 `desktop-release` 运行（52230531199）从 Novie_CP_daemon main 的 `64cdcad` 构建，两个平台使用同一个版本号（ADR 0153）。登录电脑后 Novie 图标会自动显示在菜单栏（NOV-7515，ADR 0164）；修复 macOS 登录时的启动交接，以及卸载重装后登录时打开失效的问题（NOV-7515）；修复 Novie 未打开时后台服务反复从私有更新程序启动的问题（NOV-7577）。1.0.23 没有进入线上更新入口，其诊断记录改动（NOV-7497）随本版一起提供。已安装 UAT 1.0.19 至 1.0.23 的电脑会通过后台更新收到此版本；已安装 2026-12-03 撤回的那个 1.0.19 的电脑，请手动安装一次。
 
-安装包已完成 Developer ID 签名、公证和 stapling。请只从 [UAT 1.0.23 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.23) 下载，安装包、校验和和来源记录都在那里；`desktop.novamindlabs.ai/releases/uat/v1.0.23/` 下的文件是更早的一次 1.0.23 构建，不是本版安装包（NOV-7511）。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
+安装包已完成 Developer ID 签名、公证和 stapling，同一安装包也发布在 `https://desktop.novamindlabs.ai/releases/uat/v1.0.24/Novie-1.0.24-arm64.dmg`。安装包、校验和和来源记录见 [UAT 1.0.24 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-v1.0.24)。客户端继续从固定 UAT 更新入口读取独立签名的清单。如果旧 UAT 版本的定时检查已经停滞，请手动安装签名包一次，再使用现有后台更新计划。
 
 ## 当前 Windows UAT 版本
 
-Novie Desktop APP UAT 1.0.23 适用于 Windows 11 x64，与 macOS UAT 1.0.23 由同一次 `desktop-release` 运行（50932691924）从 Novie_CP_daemon main 的 `9182391` 构建，版本号由 Windows 签名 gate 在 UAT macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版新增“暂时不可用”和 Ingest 上传失败的诊断记录（NOV-7497），应用功能与 1.0.22 相同。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.12 或 1.0.19 至 1.0.22 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 1.0.23 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v1.0.23)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
+Novie Desktop APP UAT 1.0.24 适用于 Windows 11 x64，与 macOS UAT 1.0.24 由同一次 `desktop-release` 运行（52230531199）从 Novie_CP_daemon main 的 `64cdcad` 构建，版本号由 Windows 签名 gate 在 UAT macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。登录电脑后 Novie 图标会自动显示在托盘（NOV-7515，ADR 0164），并包含 1.0.23 的诊断记录改动（NOV-7497）。安装后会自动启动应用和后台服务，并从固定的 UAT Windows 入口读取独立签名的清单。已安装 0.1.3 至 0.1.12 或 1.0.19 至 1.0.23 的电脑会通过应用内更新收到此版本。安装包和校验和见 [UAT Windows 1.0.24 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/uat-windows-v1.0.24)。更早于 0.1.3 的 Windows UAT 包没有更新公钥，请手动安装一次此版本。
 
 ## 当前 Windows PROD 版本
 
