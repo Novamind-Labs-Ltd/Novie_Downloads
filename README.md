@@ -60,11 +60,11 @@ Windows 清单由 Novie_CP_daemon `windows-public-signing` workflow 的 `appcast
 
 ## 当前 DEV 版本
 
-Novie Desktop APP DEV 1.0.44 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.44 由同一次 `desktop-release` 运行（52846215190）从 Novie_CP_daemon `dev` 分支的 `29227ce` 构建，两个平台使用同一个版本号（ADR 0153）。本版修复会话记忆采集的两个问题：AI 工作期间，后台任务或子代理的通知不再顶替用户说的话（NOV-7633）；AI 连续工作超过一小时才答完的回合不再丢失，用户说的话最多在内存中保留 24 小时，不写入磁盘（NOV-7638、ADR 0167）。采集需要设备上已安装受管的 Memory hook。其余与 1.0.43 相同。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.44 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.44) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
+Novie Desktop APP DEV 1.0.45 适用于 macOS 14 或更高版本的 Apple Silicon Mac，与 Windows DEV 1.0.45 由同一次 `desktop-release` 运行（52860919712）从 Novie_CP_daemon `dev` 分支的 `a74bfce` 构建，两个平台使用同一个版本号（ADR 0153）。本版修复会话记忆的两个问题：每个会话各用各的采集许可，一个会话不能采集时，不再让其他会话的回合丢失（NOV-7645）；在 Claude 桌面应用的侧边聊天里回复“绑定到 <名称>”现在能绑定 workload（NOV-7643）。两者都需要设备上已安装受管的 Memory hook。其余与 1.0.44 相同。安装包已完成 Developer ID 签名、公证和 stapling；DEV 更新清单由 CI 在 `dev-macos-publish` 环境中用 DEV 私钥签名（ADR 0155）。安装包、校验和和来源记录在 [DEV 1.0.45 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-v1.0.45) 下载，客户端从固定的 DEV 入口读取签名清单；已安装的 DEV 版本会通过后台更新收到此版本。
 
 ## 当前 Windows DEV 版本
 
-Novie Desktop APP DEV 1.0.44 适用于 Windows 11 x64，与 macOS DEV 1.0.44 由同一次 `desktop-release` 运行（52846215190）从 `29227ce` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的两处会话记忆采集修复（NOV-7633、NOV-7638）只对 macOS 有效，因为 Windows 安装包目前不带 Memory hook，不采集会话；其余与 1.0.43 相同。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.44 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.44)。
+Novie Desktop APP DEV 1.0.45 适用于 Windows 11 x64，与 macOS DEV 1.0.45 由同一次 `desktop-release` 运行（52860919712）从 `a74bfce` 构建，版本号由 Windows 签名 gate 在 DEV macOS 和 Windows 清单中取最高版本后递增（ADR 0148、ADR 0153）。本版的两处会话记忆修复（NOV-7645、NOV-7643）只对 macOS 有效，因为 Windows 安装包目前不带 Memory hook，不采集会话；其余与 1.0.44 相同。安装后会自动启动应用和后台服务，并从固定的 DEV Windows 入口读取独立签名的清单；已安装的 DEV 版本会通过应用内更新收到此版本。安装包和校验和见 [DEV Windows 1.0.45 Release](https://github.com/Novamind-Labs-Ltd/Novie_Downloads/releases/tag/dev-windows-v1.0.45)。
 
 ## 当前 UAT 版本
 
